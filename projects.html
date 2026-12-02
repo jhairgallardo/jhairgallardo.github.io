@@ -15,7 +15,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Projects | Gianmarco Jhair Gallardo</title>
-    <meta name="description" content="Independent projects by Gianmarco Jhair Gallardo, with code on GitHub.">
+    <meta name="description" content="Projects by Gianmarco Jhair Gallardo, with code on GitHub.">
     <meta name="author" content="Gianmarco Jhair Gallardo">
     <link rel="canonical" href="https://jhairgallardo.github.io/projects.html">
 
@@ -23,11 +23,11 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://jhairgallardo.github.io/projects.html">
     <meta property="og:title" content="Projects | Gianmarco Jhair Gallardo">
-    <meta property="og:description" content="Independent projects by Gianmarco Jhair Gallardo, with code on GitHub.">
+    <meta property="og:description" content="Projects by Gianmarco Jhair Gallardo, with code on GitHub.">
     <meta property="og:image" content="https://jhairgallardo.github.io/images/jhair.jpg">
     <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="Projects | Gianmarco Jhair Gallardo">
-    <meta name="twitter:description" content="Independent projects by Gianmarco Jhair Gallardo, with code on GitHub.">
+    <meta name="twitter:description" content="Projects by Gianmarco Jhair Gallardo, with code on GitHub.">
     <meta name="twitter:image" content="https://jhairgallardo.github.io/images/jhair.jpg">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -77,10 +77,22 @@
 
             <!-- Content -->
             <div class="content">
-                <h1 class="page-title">Independent Projects</h1>
-                <p class="lead">Projects I've built on my own, outside my published research.</p>
+                <h1 class="page-title">Projects</h1>
+                <p class="lead">Projects with public code, newest first. See also my <a href="https://github.com/jhairgallardo" target="_blank" rel="noopener noreferrer">GitHub</a> profile.</p>
 
                 <!-- Each project uses the same layout as a publication; project images live in images/projects/ -->
+
+                <!-- SADL on LeJEPA -->
+                <article class="pub">
+                    <div class="pub-thumb"><img src="images/projects/SADL_LeJEPA.png" alt="Encoder variation share during pretraining on video over 400 epochs: with SADL it stays high and ends near 0.9, while with LeJEPA alone it drops to about 0.1 early and recovers only to about 0.55" width="960" height="768" loading="lazy"></div>
+                    <div>
+                        <h3 class="pub-title"><a href="https://github.com/jhairgallardo/minimal-sadl-lejepa" target="_blank" rel="noopener noreferrer">SADL Regularization for LeJEPA Pretraining on Images and Video</a></h3>
+                        <p>An unofficial, minimal PyTorch implementation of <a href="https://arxiv.org/abs/2611.21596" target="_blank" rel="noopener noreferrer">SADL</a> (Supply And Demand Loss) for <a href="https://arxiv.org/abs/2511.08544" target="_blank" rel="noopener noreferrer">LeJEPA</a> pretraining with a ViT-S/16 encoder. It compares LeJEPA with and without SADL on ImageNet-100 and on consecutive frames of a walking-tour video, with linear evaluation on 12 transfer datasets.</p>
+                        <div class="pub-links">
+                            <a class="btn" href="https://github.com/jhairgallardo/minimal-sadl-lejepa" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>Code</a>
+                        </div>
+                    </div>
+                </article>
 
                 <!-- LeJEPA ImageNet-100 -->
                 <article class="pub">
